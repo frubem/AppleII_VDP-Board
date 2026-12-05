@@ -1,6 +1,6 @@
 ## AppleII VDP Board
 
-![image](.Images/image1.jpg)
+![image](./Images/image1.jpg)
 
 ## DISCLAIMER
 
