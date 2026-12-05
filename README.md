@@ -1,6 +1,6 @@
 ## AppleII VDP Board
 
-![image](https://github.com/frubem/AppleII_VDPboard/blob/main/Images/image1.jpg)
+![image](https://github.com/frubem/AppleII_VDP_Board/blob/main/Images/image1.jpg)
 
 ## DISCLAIMER
 
