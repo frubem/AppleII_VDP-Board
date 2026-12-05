@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "dram")(type "KiCad")(uri "${KIPRJMOD}/extras/dram.kicad_sym")(options "")(descr ""))
+  (lib (name "yamaha")(type "KiCad")(uri "${KIPRJMOD}/extras/yamaha.kicad_sym")(options "")(descr ""))
+  (lib (name "apple2")(type "KiCad")(uri "${KIPRJMOD}/extras/apple2.kicad_sym")(options "")(descr ""))
+)

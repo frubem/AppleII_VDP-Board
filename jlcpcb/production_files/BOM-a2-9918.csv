@@ -1,0 +1,23 @@
+Comment,Designator,Footprint,LCSC,Quantity
+10 µF,"C10,C14,C9",CP_Radial_D5.0mm_P2.00mm,C1498298,3
+10.7386 MHz,X1,Crystal_HC49-U_Horizontal_1EP_style2,C1669663,1
+33 Ω,"R2,R3",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C1743836,2
+SN74LS00N,IC2,DIP-14_W7.62mm,C181629,1
+0.1 µF,"C1,C2,C3,C4,C5,C6,C7,C8",C_Disc_D3.8mm_W2.6mm_P2.50mm,C2169797,8
+10 kΩ,R1,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,C2649453,1
+10-50 pF,C11,C_Trimmer_THT_5mm,C3273271,1
+33 pF,"C12,C13",C_Disc_D3.8mm_W2.6mm_P2.50mm,C3697965,2
+2N3904TAR,Q1,TO-92_Inline_Wide,C900702,1
+4116,IC4,DIP-16_W7.62mm,,1
+4116,IC7,DIP-16_W7.62mm,,1
+4116,IC9,DIP-16_W7.62mm,,1
+4116,IC8,DIP-16_W7.62mm,,1
+TMS9918A,IC1,DIP-40_W15.24mm,,1
+4116,IC10,DIP-16_W7.62mm,,1
+4116,IC6,DIP-16_W7.62mm,,1
+4116,IC3,DIP-16_W7.62mm,,1
+Jumper_2_Open,,PinHeader_1x02_P2.54mm_Vertical,,0
+Composite Out,J1,PinHeader_1x02_P2.54mm_Vertical,,1
+Jumper_2_Open,,PinHeader_1x02_P2.54mm_Vertical,,0
+4116,IC5,DIP-16_W7.62mm,,1
+Ext Video In (DNP),J2,PinHeader_1x02_P2.54mm_Vertical,,1

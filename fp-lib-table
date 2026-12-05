@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "apple2-bus")(type "KiCad")(uri "${KIPRJMOD}/extras/apple2-bus.pretty")(options "")(descr ""))
+  (lib (name "passives")(type "KiCad")(uri "${KIPRJMOD}/extras/passives.pretty")(options "")(descr ""))
+)

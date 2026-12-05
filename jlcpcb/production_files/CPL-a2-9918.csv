@@ -1,0 +1,35 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,6.205,65.9,180.0,top
+C10,10 µF,CP_Radial_D5.0mm_P2.00mm,121.77,17.37,90.0,top
+C11,10-50 pF,C_Trimmer_THT_5mm,5.715,14.605,-90.0,top
+C12,33 pF,C_Disc_D3.8mm_W2.6mm_P2.50mm,26.52,21.47,90.0,top
+C13,33 pF,C_Disc_D3.8mm_W2.6mm_P2.50mm,6.2,21.47,90.0,top
+C14,10 µF,CP_Radial_D5.0mm_P2.00mm,115.42,21.72,-90.0,top
+C2,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,20.165,65.9,0.0,top
+C3,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,34.135,65.9,180.0,top
+C4,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,48.115,65.9,0.0,top
+C5,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,62.085,65.9,180.0,top
+C6,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,76.055,65.9,0.0,top
+C7,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,90.015,65.9,180.0,top
+C8,0.1 µF,C_Disc_D3.8mm_W2.6mm_P2.50mm,103.995,65.9,0.0,top
+C9,10 µF,CP_Radial_D5.0mm_P2.00mm,109.07,25.53,-90.0,top
+IC1,TMS9918A,DIP-40_W15.24mm,58.275,23.985,0.0,top
+IC10,4116,DIP-16_W7.62mm,104.0,50.66,270.0,top
+IC2,SN74LS00N,DIP-14_W7.62mm,92.56,23.99,270.0,top
+IC3,4116,DIP-16_W7.62mm,6.21,50.66,270.0,top
+IC4,4116,DIP-16_W7.62mm,20.17,50.67,270.0,top
+IC5,4116,DIP-16_W7.62mm,34.14,50.67,270.0,top
+IC6,4116,DIP-16_W7.62mm,48.12,50.67,270.0,top
+IC7,4116,DIP-16_W7.62mm,62.09,50.67,270.0,top
+IC8,4116,DIP-16_W7.62mm,76.06,50.67,270.0,top
+IC9,4116,DIP-16_W7.62mm,90.02,50.67,270.0,top
+J1,Composite Out,PinHeader_1x02_P2.54mm_Vertical,121.92,54.61,270.0,top
+J2,Ext Video In (DNP),PinHeader_1x02_P2.54mm_Vertical,121.92,44.45,270.0,top
+JP1,Jumper_2_Open,PinHeader_1x02_P2.54mm_Vertical,102.72,12.56,90.0,top
+JP2,Jumper_2_Open,PinHeader_1x02_P2.54mm_Vertical,107.8,12.56,90.0,top
+P1,A2Bus,Male_Card-Edge_50_pin__100_mil,84.305,3.67,0.0,top
+Q1,2N3904TAR,TO-92_Inline_Wide,113.665,43.04,180.0,top
+R1,10 kΩ,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,111.61,37.96,180.0,top
+R2,33 Ω,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,111.61,51.93,-90.0,top
+R3,33 Ω,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,115.42,51.93,90.0,top
+X1,10.7386 MHz,Crystal_HC49-U_Horizontal_1EP_style2,16.36,23.075,0.0,top

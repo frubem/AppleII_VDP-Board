@@ -1,38 +1,17 @@
-## AppleII VDP Board
+![image](./images/image1.jpg)
 
-![image](./Images/image1.jpg)
+E-Z Color Graphics Interface
+============================
 
-## DISCLAIMER
+This is a recreation of Steve Ciarcia's E-Z Color Graphics Interface, a card
+that adds a Texas Instruments TMS9918A (the same chip that provided graphics
+in the TI-99/4A, among others) to the Apple II.  It was described in the August
+1982 issue of _Byte_ magazine, which included the schematic, a photo of an
+assembled board, and some example source code.  
 
-Any use of this project is **under your own responsibility**.
-You will be responsible of checking the correct construction and functionality of your board.
-By using this project You will agree that I cannot be held responsible if it will destroy any of your devices, damage your computer, burn down your house or whatever.
+The PCB layout included here is a rough approximation of the original.  The
+original design used axial electrolytic capacitors so as not to intrude on the
+neighboring expansion slot, but the 5-mm height of the Panasonic ECE-A1EKS100B
+radial electrolytic capacitors called out in the BOM should be shorter than the
+socketed DIP chips used on the board.
 
-### Introduction
-
-This is a transcription into KiCad of Steve Ciarcia's E-Z Color Graphics
-Interface, described in the [August 1982 issue of Byte magazine](https://archive.org/details/byte-magazine-1982-08).
-It's not a line-for-line copy, but takes advantage of KiCad features that
-wouldn't have been available 40 years ago.  
-
-Originally it was posted this on
-[GitLab](https://gitlab.com/salfter/a2-9918), and that's where you can also
-find gerbers, a STEP model, and other extras, though KiCad 6 should be 
-sufficient to regenerate those from the files presented here.  Parts are 
-annotated with manufacturer and part-number fields, and current (as of 
-December 2022) distributor SKUs are provided for all but the TMS9918A...
-you'll need to trawl eBay for one of those.  
-
-The sockets_*.kicad_sch sheets are present so that any BOM that you generate
-will include sockets for all devices that can use them.
-
-As with the schematic, the PCB layout isn't a 1:1 copy.  The article didn't
-provide the author's original layout, so mine is what I came up with on my
-own.  The components are laid out in a similar order, but the connections
-between them are my own work.  I haven't yet had a chance to build this 
-board.
-
-KiCad has gotten better at including symbols and footprints in files, but
-you might still find my [kicad-libs](https://gitlab.com/salfter/kicad-libs)
-collection useful, especially if you want to modify these files or grab
-symbols out of it (footprints are all stock KiCad, IIRC).
